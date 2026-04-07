@@ -1,0 +1,6 @@
+All rights reserved 2026 by Shadman Adman
+
+This repository and all its contents are the exclusive property of the author.
+No permission is granted to copy, distribute, modify, publish, or use any part
+of this code or documentation for any purpose, unless explicit written
+permission is provided by the author.
